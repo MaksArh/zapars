@@ -1,0 +1,9 @@
+node_modules/
+browsers/
+data/
+.env
+*.zip
+*.db
+*.db-wal
+*.db-shm
+*.log

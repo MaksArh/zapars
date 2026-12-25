@@ -1,0 +1,21 @@
+{
+  "name": "zalo-tg-realtor",
+  "version": "1.0.0",
+  "description": "Локальный мост Zalo Web -> Telegram-форум для риэлторов во Вьетнаме",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings src/index.js",
+    "test": "node --no-warnings --test test/*.test.js",
+    "diagnose": "node --no-warnings src/zalo-diagnostics.js",
+    "install-browser": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "grammy": "^1.34.0",
+    "playwright": "^1.50.0",
+    "sharp": "^0.35.6"
+  }
+}
